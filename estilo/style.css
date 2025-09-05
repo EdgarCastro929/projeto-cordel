@@ -1,1 +1,56 @@
 @charset "UTF-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+html , body{
+    min-height: 100vh;
+    background-color: gray;
+}
+header{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+header > h1{
+    font-variant: uppercase;
+    padding-top: 50px;
+}
+header > p{
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+header a, footer a{
+    color: white;
+    font-weight: bolder;
+    text-decoration: none;
+}
+header a:hover, footer a:hover{
+    text-decoration: underline;
+}
+section{
+    padding-left: 30px;
+    padding-top: 10vh;
+    padding-bottom: 10vh; 
+    line-height: 2em;
+}
+section.imagem > p{
+    background-color: #00000081;
+    width: 400px;
+}
+.normal{
+    background-color: white;
+    color: black;
+}
+.imagem{
+    background-color: #2c2c2c;
+    color: white;
+}
+footer{
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
